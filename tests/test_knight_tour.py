@@ -3,9 +3,9 @@ Unit tests for the knight tour solver.
 """
 
 import pytest
-from board import Board, Cell
-from knight import KnightMoves
-from solver import KnightTourSolver
+from knight_tour.board import Board, Cell
+from knight_tour.knight import KnightMoves
+from knight_tour.solver import KnightTourSolver
 
 
 class TestBoard:
