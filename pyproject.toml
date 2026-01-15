@@ -1,0 +1,26 @@
+[project]
+name = "knight-tour"
+version = "0.1.0"
+description = "Generalized knight tour problem solver using OR-Tools"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Knight Solver", email = "iwao@u-toyama.ac.jp" }
+]
+dependencies = [
+    "ortools>=9.7.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+knight-tour = "knight_tour.main:main"
